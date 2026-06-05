@@ -1,0 +1,1119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EL BADRA HOUMAM | Creative Developer & AI Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Houmam El Badra, first-year GIIA engineering student at ENSA Safi. Creative Software Developer, Graphic Designer, and Video Editor.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;700;800&family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Background Canvas & Utilities -->
+    <canvas id="space-canvas"></canvas>
+    <div id="custom-cursor"></div>
+    <div id="custom-cursor-ring"></div>
+    <div id="scroll-progress"></div>
+    <div class="cyber-scanline"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="header-nav" id="top-nav" aria-label="Main Navigation">
+                        <ul class="nav-links">
+                <li><a href="#hero" class="active"><span class="nav-num">01.</span> <span class="nav-text">Home</span></a></li>
+                <li><a href="#skills"><span class="nav-num">02.</span> <span class="nav-text">Skills</span></a></li>
+                <li><a href="#timeline"><span class="nav-num">03.</span> <span class="nav-text">Milestones</span></a></li>
+                <li><a href="#projects"><span class="nav-num">04.</span> <span class="nav-text">Projects</span></a></li>
+                <li><a href="#experience"><span class="nav-num">05.</span> <span class="nav-text">Experience</span></a></li>
+                <li><a href="#certifications"><span class="nav-num">06.</span> <span class="nav-text">Credentials</span></a></li>
+                <li><a href="#brands"><span class="nav-num">07.</span> <span class="nav-text">Design</span></a></li>
+                <li><a href="#contact-me"><span class="nav-num">08.</span> <span class="nav-text">Contact</span></a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 1. Hero Section -->
+        <section id="hero" class="hero-wrapper">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-info">
+                        <span class="hero-salutation">Hello World // Welcome</span>
+                        <h1 class="hero-name">
+                            <span class="hero-name-first">EL BADRA</span>
+                            <span class="hero-name-last">HOUMAM</span>
+                        </h1>
+                        <div class="hero-role-wrapper">
+                            <span id="typewriter-text"></span>
+                            <span class="typewriter-cursor"></span>
+                        </div>
+                        <p class="hero-bio">
+                            I am a first-year GIIA engineering student at ENSA Safi. I operate at the nexus of technology and digital craftsmanship—engineering intelligent systems by day and designing visuals by night.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary">Consult Projects <i class="fas fa-arrow-right"></i></a>
+                            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="avatar-hud-ring"></div>
+                        <div class="avatar-wrapper">
+                            <div class="avatar-glow"></div>
+                            <div class="avatar-3d-card" style="background-image: url('profile/profile.jpg');"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-indicator" aria-label="Scroll down to About section">
+                <span>SCROLL DOWN</span>
+                <div class="mouse-scroller"></div>
+            </a>
+        </section>
+
+        <!-- 1.5 About Me Section -->
+        <section id="about">
+            <div class="section-divider section-divider-top"></div>
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">01.5 / About Me</span>
+                    <span class="title-main">About Me</span>
+                </h2>
+                
+                <div class="about-bento bento-grid">
+                    <div class="bento-card bento-about-text">
+                        <p>
+                            I am a first-year GIIA engineering student at ENSA Safi. Navigating the boundary between software development and creative design, I strive to build innovative digital solutions.
+                        </p>
+                        <p>
+                            My journey is marked by active involvement in high-impact projects, from developing <strong>Moustakbali</strong>—an award-winning FinTech platform for financial education created during my time at InJaz El Maghrib—to prototyping sustainable innovations like <strong>EcoCollect</strong>.
+                        </p>
+                        <p>
+                            With a natural inclination for leadership and creativity, I embody multiple roles: <strong>Graphic Designer</strong>, <strong>Video Editor</strong>, and <strong>Problem Solver</strong>. I have served as Media Manager for the <strong>PIXEL</strong>, <strong>Falcon</strong>, and <strong>Enactus</strong> clubs. When I'm not coding or designing, I'm a passionate <strong>Gaming Enthusiast</strong> always looking for the next digital adventure.
+                        </p>
+                    </div>
+                    
+                    <div class="bento-card bento-about-image">
+                        <img src="profile/profile 2 (2).jpg" alt="Houmam El Badra working">
+                    </div>
+                    
+                    <div class="stats-grid">
+                        <div class="bento-card stat-item">
+                            <span class="stat-number" id="stat-projects">03+</span>
+                            <span class="stat-name">Major Projects</span>
+                        </div>
+                        <div class="bento-card stat-item">
+                            <span class="stat-number" id="stat-clubs">04</span>
+                            <span class="stat-name">Clubs & Assos</span>
+                        </div>
+                        <div class="bento-card stat-item">
+                            <span class="stat-number" id="stat-certs">04</span>
+                            <span class="stat-name">Certifications</span>
+                        </div>
+                        <div class="bento-card stat-item">
+                            <span class="stat-number" id="stat-hackathons">02</span>
+                            <span class="stat-name">Hackathons</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 2. Skills & Languages Section -->
+        <section id="skills">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">02 / Skills</span>
+                    <span class="title-main">Languages & Skills</span>
+                </h2>
+                
+                <div class="skills-grid">
+                    <div class="bento-card skills-card">
+                        <h3>Programming Languages</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python">
+                                <span>Python <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java">
+                                <span>Java <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C">
+                                <span>C <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP">
+                                <span>PHP <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+                                <span>JavaScript <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matlab/matlab-original.svg" alt="MATLAB">
+                                <span>MATLAB <span class="skill-badge">Basics</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card">
+                        <h3>Web Development</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5">
+                                <span>HTML5 <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3">
+                                <span>CSS3 <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL">
+                                <span>MySQL <span class="skill-badge">Basics</span></span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React">
+                                <span>React <span class="skill-badge">Basics</span></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card">
+                        <h3>Design & Media Creation</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <i class="fas fa-pen-nib" style="color: #FFB300;"></i>
+                                <span>Graphic Design</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-video" style="color: #FF5252;"></i>
+                                <span>Video Editing</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card">
+                        <h3>Soft Skills</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <i class="fas fa-puzzle-piece" style="color: var(--color-primary);"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-people-carry" style="color: var(--color-primary);"></i>
+                                <span>Teamwork</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-comments" style="color: var(--color-primary);"></i>
+                                <span>Communication</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-chess-king" style="color: var(--color-primary);"></i>
+                                <span>Leadership</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-lightbulb" style="color: var(--color-primary);"></i>
+                                <span>Creativity</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card" style="grid-column: span 2;">
+                        <h3>Languages</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <i class="fas fa-language" style="color: var(--color-secondary);"></i>
+                                <span>Arabic</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-language" style="color: var(--color-secondary);"></i>
+                                <span>French</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-language" style="color: var(--color-secondary);"></i>
+                                <span>English</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 3. Highlights Timeline Section -->
+        <section id="timeline">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">03 / Milestones</span>
+                    <span class="title-main">Milestones</span>
+                </h2>
+                
+                <div class="roadmap-container">
+                    <div class="roadmap-backbone">
+                        <div class="roadmap-backbone-fill"></div>
+                    </div>
+
+                    <!-- Milestone 1 -->
+                    <div class="roadmap-node roadmap-node-left reveal">
+                        <div class="roadmap-marker"></div>
+                        <div class="roadmap-content">
+                            <span class="roadmap-tag">PROJECT / GREEN TECH</span>
+                            <h3 class="roadmap-title">EcoCollect</h3>
+                            <h4 class="roadmap-subtitle">Creator / Architect</h4>
+                            <img src="miltsones/ecocollect.jpeg" alt="EcoCollect Presentation" class="roadmap-media" onclick="openLightbox('milestones', 0)" style="cursor: none;">
+                            <p>Designed and prototyped an eco-friendly smart waste collection infrastructure model. Focused on algorithmic route tracking and recycling incentive structures.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 2 -->
+                    <div class="roadmap-node roadmap-node-right reveal">
+                        <div class="roadmap-marker"></div>
+                        <div class="roadmap-content">
+                            <span class="roadmap-tag">2026 / NETWORKING</span>
+                            <h3 class="roadmap-title">GITEX AFRICA</h3>
+                            <h4 class="roadmap-subtitle">ENSA Delegate Attendee</h4>
+                            <img src="miltsones/gitex%20africa.jpeg" alt="GITEX Africa Expo" class="roadmap-media" onclick="openLightbox('milestones', 1)" style="cursor: none;">
+                            <p>Attended Africa's premier technology and startup summit. Interacted with product engineers, explored novel tech stacks, and investigated deep-tech research outputs.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 3 -->
+                    <div class="roadmap-node roadmap-node-left reveal">
+                        <div class="roadmap-marker"></div>
+                        <div class="roadmap-content">
+                            <span class="roadmap-tag">HACKATHON / ECOLOGY</span>
+                            <h3 class="roadmap-title">Water4Future</h3>
+                            <h4 class="roadmap-subtitle">Competitive Participant</h4>
+                            <img src="miltsones/waterforfutur.jpeg" alt="Water4Future Hackathon Team" class="roadmap-media" onclick="openLightbox('milestones', 2)" style="cursor: none;">
+                            <p>Collaboratively designed an interactive software solution targeting water management issues. Formulated resource trackers within tight hackathon limits.</p>
+                        </div>
+                    </div>
+
+                    <!-- Milestone 4 -->
+                    <div class="roadmap-node roadmap-node-right reveal">
+                        <div class="roadmap-marker"></div>
+                        <div class="roadmap-content">
+                            <span class="roadmap-tag">2026 / ENTREPRENEURSHIP</span>
+                            <h3 class="roadmap-title">InJaz El Maghrib</h3>
+                            <h4 class="roadmap-subtitle">Project Lead (Moustakbali)</h4>
+                            <video src="miltsones/video injazz.mp4" poster="miltsones/injazz.jpeg" controls class="roadmap-media" style="cursor: auto;"></video>
+                            <p>Led a student business venture under InJaz Company Program to construct 'Moustakbali'—a gamified fintech module providing actionable saving paths to students.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 4. Projects Section -->
+        <section id="projects">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">04 / Projects</span>
+                    <span class="title-main">Projects</span>
+                </h2>
+                
+                <p style="margin-bottom: var(--space-md); font-family: var(--font-mono); font-size: 0.9rem; border-left: 2px solid var(--color-secondary); padding-left: 15px;">
+                    <i class="fas fa-info-circle" style="color: var(--color-secondary); margin-right: 8px;"></i>
+                    Click <strong>"Explore Project"</strong> to enter the interactive workspace containing pdf files, presentations, source code, and assets.
+                </p>
+
+                <div class="projects-showcase-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card reveal">
+                        <div class="project-media-box">
+                            <img src="les projets/SAFI IMMO/WhatsApp Image 2026-05-07 at 20.49.17.jpeg" alt="SAFI IMMO Interface">
+                        </div>
+                        <div class="project-details">
+                            <h3>SAFI IMMO</h3>
+                            <p>A modern and innovative real estate presentation platform. Designed to offer a fluid interface that simplifies property searching, with a user-centered design.</p>
+                            <button class="btn btn-secondary" onclick="openProjectHub('safi')"><i class="fas fa-rocket"></i> Explore Project</button>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card reveal">
+                        <div class="project-media-box">
+                            <video src="les projets/Moustakbali/video injazz.mp4" poster="les projets/Moustakbali/WhatsApp Image 2026-05-07 at 17.56.56.jpeg" muted loop playsinline preload="metadata"></video>
+                        </div>
+                        <div class="project-details">
+                            <h3>Moustakbali</h3>
+                            <p>A complete FinTech platform designed to revolutionize financial education. It integrates savings tools, budgeting features, and gamified immersive learning.</p>
+                            <button class="btn btn-secondary" onclick="openProjectHub('moustakbali')"><i class="fas fa-rocket"></i> Explore Project</button>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card reveal">
+                        <div class="project-media-box">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211041.png" alt="Houmam Design Showcase">
+                        </div>
+                        <div class="project-details">
+                            <h3>Houmam Design</h3>
+                            <p>My personal creative portfolio highlighting my graphic design and creative skills. It showcases an avant-garde, immersive design driven by high-quality micro-interactions.</p>
+                            <button class="btn btn-secondary" onclick="openProjectHub('houmam')"><i class="fas fa-rocket"></i> Explore Project</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 4.5 Academic Core Section -->
+        <section id="academic" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">04.5 / Academic</span>
+                    <span class="title-main">Academic Core</span>
+                </h2>
+                
+                <div class="academic-grid bento-grid">
+                    <div class="bento-card academic-card academic-card-small">
+                        <i class="fab fa-ubuntu academic-icon"></i>
+                        <h3>Operating Systems</h3>
+                        <p>Ubuntu/Linux environments, advanced scripting, system admin, and thread processes.</p>
+                    </div>
+                    
+                    <div class="bento-card academic-card academic-card-small">
+                        <i class="fas fa-microchip academic-icon"></i>
+                        <h3>Architecture</h3>
+                        <p>Low-level hardware design, CPU architectures, and memory mapping optimizations.</p>
+                    </div>
+                    
+                    <div class="bento-card academic-card academic-card-small">
+                        <i class="fas fa-square-root-variable academic-icon"></i>
+                        <h3>Engineering Math</h3>
+                        <p>Advanced calculus, linear algebra operations, and discrete structures algorithms.</p>
+                    </div>
+                    
+                    <div class="bento-card academic-card academic-card-large">
+                        <i class="fas fa-brain academic-icon"></i>
+                        <h3>Machine Learning</h3>
+                        <p>Model training, regression algorithms, data feature sets preparation, and predictions.</p>
+                    </div>
+                    
+                    <div class="bento-card academic-card academic-card-large">
+                        <i class="fas fa-project-diagram academic-icon"></i>
+                        <h3>UML Modeling</h3>
+                        <p>Enterprise layout diagrams, object-oriented mapping, and architectural systems design.</p>
+                    </div>
+                    
+                    <div class="bento-card academic-card academic-card-wide">
+                        <i class="fab fa-python academic-icon"></i>
+                        <h3>Technical Optimization</h3>
+                        <p>Operational mathematical modeling in Python, analytical resolution of linear and combinatorial optimization problems.</p>
+                    </div>
+
+                    <div class="bento-card academic-card academic-card-small" style="grid-column: span 4;">
+                        <i class="fas fa-network-wired academic-icon"></i>
+                        <h3>IS & Databases</h3>
+                        <p>Conceptual design of SQL relational databases and enterprise software architecture.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 5. Experience & Clubs Section -->
+        <section id="experience">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">05 / Experience</span>
+                    <span class="title-main">Experience & Clubs</span>
+                </h2>
+                
+                <div class="exp-grid">
+                    <div class="exp-photo-box bento-card reveal">
+                        <img src="profile/2.jpeg" alt="Houmam El Badra media presentation">
+                    </div>
+                    
+                    <div class="exp-timeline">
+                        <!-- Club Card 1 -->
+                        <div class="exp-card-detail reveal">
+                            <div class="exp-card-year">2026</div>
+                            <img src="clubs/pxl logo white.png" alt="Pixel Club Logo" class="exp-card-logo">
+                            <h3>Media Club PIXEL</h3>
+                            <p>Media Manager</p>
+                        </div>
+
+                        <!-- Club Card 2 -->
+                        <div class="exp-card-detail reveal">
+                            <div class="exp-card-year">2025</div>
+                            <img src="clubs/CLUBFALCON_logo20230126184132.png" alt="Falcon Club Logo" class="exp-card-logo">
+                            <h3>Media Club Falcon</h3>
+                            <p>Media Manager</p>
+                        </div>
+
+                        <!-- Club Card 3 -->
+                        <div class="exp-card-detail reveal">
+                            <div class="exp-card-year">2025</div>
+                            <img src="clubs/enactus 1.png" alt="Enactus Logo" class="exp-card-logo">
+                            <h3>Enactus Association</h3>
+                            <p>Media Manager</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="clubs-dock-modern reveal">
+                    <div class="club-dock-item">
+                        <img src="clubs/CLUBFALCON_logo20230126184132.png" alt="Falcon Club">
+                        <div class="club-tip">Falcon Club</div>
+                    </div>
+                    <div class="club-dock-item">
+                        <img src="clubs/pxl logo white.png" alt="Pixel Club">
+                        <div class="club-tip">Pixel Club</div>
+                    </div>
+                    <div class="club-dock-item">
+                        <img src="clubs/enactus 1.png" alt="Enactus">
+                        <div class="club-tip">Enactus</div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 6. Credentials Section -->
+        <section id="certifications">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">06 / Credentials</span>
+                    <span class="title-main">Credentials</span>
+                </h2>
+                
+                <div class="certifs-grid bento-grid">
+                    <!-- Certificate 1 -->
+                    <div class="bento-card cert-bento reveal" onclick="openLightbox('certificates', 0)">
+                        <div class="cert-pic">
+                            <img src="certficates/WhatsApp Image 2026-05-07 at 21.36.13.jpeg" alt="HackerRank SQL Basic Certificate">
+                        </div>
+                        <div class="cert-info">
+                            <h3>HackerRank</h3>
+                            <p>SQL Basic Competency validation covering relational database queries and analysis.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 2 -->
+                    <div class="bento-card cert-bento reveal" onclick="openLightbox('certificates', 1)">
+                        <div class="cert-pic">
+                            <img src="certficates/WhatsApp Image 2026-05-07 at 21.36.30.jpeg" alt="Anthropic Claude 101 Certificate">
+                        </div>
+                        <div class="cert-info">
+                            <h3>Anthropic AI Academy</h3>
+                            <p>Claude 101 Prompt Engineering Mastery and Generative Models implementation workflows.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 3 -->
+                    <div class="bento-card cert-bento reveal" onclick="openLightbox('certificates', 2)">
+                        <div class="cert-pic">
+                            <img src="certficates/WhatsApp Image 2026-05-07 at 21.36.43.jpeg" alt="Cisco Data Science Certificate">
+                        </div>
+                        <div class="cert-info">
+                            <h3>Cisco Academy</h3>
+                            <p>Introduction to Data Science analytics, dataset visualization, and baseline statistics models.</p>
+                        </div>
+                    </div>
+
+                    <!-- Certificate 4 -->
+                    <div class="bento-card cert-bento reveal" onclick="openLightbox('certificates', 3)">
+                        <div class="cert-pic">
+                            <img src="certficates/certficate injazz.jpeg" alt="INJAZ Al Maghrib Company Program Certificate">
+                        </div>
+                        <div class="cert-info">
+                            <h3>INJAZ Al Maghrib</h3>
+                            <p>Company Program Entrepreneurship validation covering business modeling, project leadership, and fiscal control.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-divider section-divider-bottom"></div>
+        </section>
+
+        <!-- 7. Creative Section (Design, Photo, Video, Tools, Academic) -->
+        <section id="brands">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">07 / Design</span>
+                    <span class="title-main">Graphic Design</span>
+                </h2>
+                
+                <p style="margin-bottom: var(--space-md);">
+                    A selection of creative interface assets and graphic designs from my online portfolio.
+                </p>
+
+                <!-- Design Marquee -->
+                <div class="marquee-container">
+                    <div class="marquee-gradient-left"></div>
+                    <div class="marquee-gradient-right"></div>
+                    <div class="marquee-track">
+                        <!-- Loop set -->
+                        <div class="marquee-item" onclick="openLightbox('houmam', 0)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211041.png" alt="Creative Interface 1">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 1</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 1)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211121.png" alt="Creative Interface 2">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 2</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 2)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211133.png" alt="Creative Interface 3">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 3</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 3)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211156.png" alt="Creative Interface 4">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 4</p></div>
+                        </div>
+                        <!-- Duplicate set for infinite loop -->
+                        <div class="marquee-item" onclick="openLightbox('houmam', 0)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211041.png" alt="Creative Interface 1">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 1</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 1)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211121.png" alt="Creative Interface 2">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 2</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 2)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211133.png" alt="Creative Interface 3">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 3</p></div>
+                        </div>
+                        <div class="marquee-item" onclick="openLightbox('houmam', 3)">
+                            <img src="les projets/Houmam Design portfolio/Screenshot 2026-05-07 211156.png" alt="Creative Interface 4">
+                            <div class="marquee-overlay"><p>Houmam Design - Screen 4</p></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="text-align: center; margin-top: var(--space-md);">
+                    <a href="https://calm-thunder-c784.h-elbadra3852.workers.dev/" target="_blank" class="btn btn-primary">
+                        Consult Design Portfolio <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7.2 Photography Section -->
+        <section id="photography" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">07.2 / Photography</span>
+                    <span class="title-main">Photography</span>
+                </h2>
+                
+                <!-- Cat Photography -->
+                <div style="margin-top: var(--space-sm); margin-bottom: var(--space-md);">
+                    <h3 style="margin-bottom: 15px; color: var(--color-primary); font-family: var(--font-heading); font-size: 1.25rem;">CAT PHOTOGRAPHY</h3>
+                    <div class="marquee-container">
+                        <div class="marquee-gradient-left"></div>
+                        <div class="marquee-gradient-right"></div>
+                        <div class="marquee-track" style="animation-duration: 28s;">
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 0)">
+                                <img src="photography/cat photography/1111.jpeg" alt="Cat Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 1)">
+                                <img src="photography/cat photography/6.jpeg" alt="Cat Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 2)">
+                                <img src="photography/cat photography/8.jpeg" alt="Cat Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 3)">
+                                <img src="photography/cat photography/dfnbhmfbhfb.jpeg" alt="Cat Pic 4">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 4)">
+                                <img src="photography/cat photography/ycbhdschjdcs.jpeg" alt="Cat Pic 5">
+                            </div>
+                            <!-- Duplicates -->
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 0)">
+                                <img src="photography/cat photography/1111.jpeg" alt="Cat Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 1)">
+                                <img src="photography/cat photography/6.jpeg" alt="Cat Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 2)">
+                                <img src="photography/cat photography/8.jpeg" alt="Cat Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 3)">
+                                <img src="photography/cat photography/dfnbhmfbhfb.jpeg" alt="Cat Pic 4">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-cat', 4)">
+                                <img src="photography/cat photography/ycbhdschjdcs.jpeg" alt="Cat Pic 5">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Portrait Photography -->
+                <div style="margin-bottom: var(--space-md);">
+                    <h3 style="margin-bottom: 15px; color: var(--color-primary); font-family: var(--font-heading); font-size: 1.25rem;">PORTRAIT PHOTOGRAPHY</h3>
+                    <div class="marquee-container">
+                        <div class="marquee-gradient-left"></div>
+                        <div class="marquee-gradient-right"></div>
+                        <div class="marquee-track marquee-track-reverse" style="animation-duration: 35s;">
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 0)">
+                                <img src="photography/portrait photography/5.jpeg" alt="Portrait Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 1)">
+                                <img src="photography/portrait photography/9.jpeg" alt="Portrait Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 2)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.14.jpeg" alt="Portrait Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 3)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.15.jpeg" alt="Portrait Pic 4">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 4)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.16.jpeg" alt="Portrait Pic 5">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 5)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.17.jpeg" alt="Portrait Pic 6">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 6)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.19.jpeg" alt="Portrait Pic 7">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 7)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-06-05 at 20.39.55 (1).jpeg" alt="Portrait Pic 8">
+                            </div>
+                            <!-- Duplicates -->
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 0)">
+                                <img src="photography/portrait photography/5.jpeg" alt="Portrait Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 1)">
+                                <img src="photography/portrait photography/9.jpeg" alt="Portrait Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 2)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.14.jpeg" alt="Portrait Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 3)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.15.jpeg" alt="Portrait Pic 4">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 4)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.16.jpeg" alt="Portrait Pic 5">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 5)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.17.jpeg" alt="Portrait Pic 6">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 6)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-05-07 at 23.17.19.jpeg" alt="Portrait Pic 7">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-portrait', 7)">
+                                <img src="photography/portrait photography/WhatsApp Image 2026-06-05 at 20.39.55 (1).jpeg" alt="Portrait Pic 8">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sunset -->
+                <div style="margin-bottom: var(--space-md);">
+                    <h3 style="margin-bottom: 15px; color: var(--color-primary); font-family: var(--font-heading); font-size: 1.25rem;">SUNSETS</h3>
+                    <div class="marquee-container">
+                        <div class="marquee-gradient-left"></div>
+                        <div class="marquee-gradient-right"></div>
+                        <div class="marquee-track" style="animation-duration: 25s;">
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 0)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.37.25 (1).jpeg" alt="Sunset Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 1)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.38.14.jpeg" alt="Sunset Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 2)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.45.13.jpeg" alt="Sunset Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 3)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.46.02.jpeg" alt="Sunset Pic 4">
+                            </div>
+                            <!-- Duplicates -->
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 0)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.37.25 (1).jpeg" alt="Sunset Pic 1">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 1)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.38.14.jpeg" alt="Sunset Pic 2">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 2)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.45.13.jpeg" alt="Sunset Pic 3">
+                            </div>
+                            <div class="marquee-item" onclick="openLightbox('photography-sunset', 3)">
+                                <img src="photography/sunset/WhatsApp Image 2026-06-05 at 20.46.02.jpeg" alt="Sunset Pic 4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7.3 Videography Section -->
+        <section id="videography" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">07.3 / Videography</span>
+                    <span class="title-main">Videography</span>
+                </h2>
+                
+                <!-- Documentaries -->
+                <div style="margin-top: var(--space-sm); margin-bottom: var(--space-md);">
+                    <h3 style="margin-bottom: var(--space-sm); color: var(--color-primary); font-family: var(--font-heading); font-size: 1.25rem;">DOCUMENTARIES</h3>
+                    <div class="vids-grid">
+                        <div class="vid-card" onclick="openLightbox('videography-documentary', 0)">
+                            <div class="vid-player-box">
+                                <video src="videography/documentary video/ikgai.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Ikigai</h3>
+                                <p>Documentary Motion</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vid-card" onclick="openLightbox('videography-documentary', 1)">
+                            <div class="vid-player-box">
+                                <video src="videography/documentary video/rachid yazami.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Rachid Yazami</h3>
+                                <p>Documentary Motion</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vid-card" onclick="openLightbox('videography-documentary', 2)">
+                            <div class="vid-player-box">
+                                <video src="videography/documentary video/مجلس.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>مجلس (Majlis)</h3>
+                                <p>Documentary Motion</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shorts & Creative -->
+                <div style="margin-bottom: var(--space-md);">
+                    <h3 style="margin-bottom: var(--space-sm); color: var(--color-primary); font-family: var(--font-heading); font-size: 1.25rem;">SHORTS & CINEMATIC EDITS</h3>
+                    <div class="vids-grid">
+                        <div class="vid-card" onclick="openLightbox('videography-short', 0)">
+                            <div class="vid-player-box">
+                                <video src="videography/short video/WhatsApp Video 2025-12-07 at 19.54.42_5fea350e.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Short Video 1</h3>
+                                <p>Reel / Social Clip</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vid-card" onclick="openLightbox('videography-short', 1)">
+                            <div class="vid-player-box">
+                                <video src="videography/short video/WhatsApp Video 2025-12-07 at 19.55.06_602a1a7c.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Short Video 2</h3>
+                                <p>Reel / Social Clip</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vid-card" onclick="openLightbox('videography-short', 2)">
+                            <div class="vid-player-box">
+                                <video src="videography/short video/WhatsApp Video 2025-12-07 at 19.55.08_4c3c2e14.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Short Video 3</h3>
+                                <p>Reel / Social Clip</p>
+                            </div>
+                        </div>
+                        
+                        <div class="vid-card" onclick="openLightbox('videography-short', 3)">
+                            <div class="vid-player-box">
+                                <video src="videography/short video/WhatsApp Video 2025-12-07 at 19.59.54_39d0ffe8.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Short Video 4</h3>
+                                <p>Reel / Social Clip</p>
+                            </div>
+                        </div>
+
+                        <div class="vid-card" onclick="openLightbox('videography-short', 4)">
+                            <div class="vid-player-box">
+                                <video src="videography/short video/WhatsApp Video 2025-12-07 at 20.00.06_72262845.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Short Video 5</h3>
+                                <p>Reel / Social Clip</p>
+                            </div>
+                        </div>
+
+                        <div class="vid-card" onclick="openLightbox('videography-creative', 0)">
+                            <div class="vid-player-box">
+                                <video src="videography/videographz video/WhatsApp Video 2025-12-07 at 19.55.10_09ed60ec.mp4" muted loop playsinline preload="metadata"></video>
+                                <div class="vid-play-btn"><i class="fas fa-play"></i></div>
+                            </div>
+                            <div class="vid-details">
+                                <h3>Creative Video</h3>
+                                <p>Cinematic Production</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7.5 Tools Section -->
+        <section id="outils" style="padding-top: 0;">
+            <div class="container">
+                <h2 class="section-title reveal">
+                    <span class="section-num">07.5 / Tools</span>
+                    <span class="title-main">Tools & Software</span>
+                </h2>
+                
+                <div class="skills-grid">
+                    <div class="bento-card skills-card">
+                        <h3>IT Development</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" alt="GitHub" style="filter: invert(1);">
+                                <span>GitHub</span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git">
+                                <span>Git</span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" alt="VS Code">
+                                <span>VS Code</span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/intellij/intellij-original.svg" alt="IntelliJ">
+                                <span>IntelliJ IDEA</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card">
+                        <h3>Artificial Intelligence</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <i class="fas fa-brain" style="color: #D97757;"></i>
+                                <span>Claude AI</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-bolt" style="color: var(--color-primary);"></i>
+                                <span>Antigravity</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-mouse-pointer" style="color: #fff;"></i>
+                                <span>Cursor Editor</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bento-card skills-card" style="grid-column: span 2;">
+                        <h3>Creative Design & Post Production</h3>
+                        <div class="skills-pills">
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/photoshop/photoshop-original.svg" alt="Photoshop">
+                                <span>Adobe Photoshop</span>
+                            </div>
+                            <div class="skill-pill">
+                                <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" alt="Canva">
+                                <span>Canva Suite</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-sliders-h" style="color: #31A8FF;"></i>
+                                <span>Adobe Lightroom</span>
+                            </div>
+                            <div class="skill-pill">
+                                <i class="fas fa-video" style="color: #fff;"></i>
+                                <span>CapCut Pro</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Contact Section -->
+        <section id="contact-me">
+            <div class="container">
+                <h2 class="section-title reveal" style="margin-bottom: var(--space-lg);">
+                    <span class="section-num">08 / Contact</span>
+                    <span class="title-main">Contact Me</span>
+                </h2>
+                <div class="contact-grid">
+                    <div class="contact-brand reveal">
+                        <div class="contact-avatar-box">
+                            <img src="profile/WhatsApp Image 2026-05-07 at 22.40.40.jpeg" alt="Houmam Avatar">
+                        </div>
+                        <h2 class="contact-brand-title">Let's build<br>something epic.</h2>
+                        <div class="contact-directory">
+                            <a href="mailto:h.elbadra3852@uca.ac.ma" target="_blank" class="contact-card-link">
+                                <i class="fas fa-envelope"></i> <span>h.elbadra3852@uca.ac.ma</span>
+                            </a>
+                            <a href="https://wa.me/212688938435" target="_blank" class="contact-card-link">
+                                <i class="fab fa-whatsapp"></i> <span>+212 688 938 435</span>
+                            </a>
+                            <a href="https://github.com/Houmamba1" target="_blank" class="contact-card-link">
+                                <i class="fab fa-github"></i> <span>GitHub Profile</span>
+                            </a>
+                            <a href="https://www.linkedin.com/in/houmam-el-badra-15b5052b5" target="_blank" class="contact-card-link">
+                                <i class="fab fa-linkedin"></i> <span>LinkedIn Profile</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form reveal">
+                        <form onsubmit="event.preventDefault(); alert('Message transmission mockup complete!');">
+                            <div class="input-container">
+                                <input type="text" id="name" required>
+                                <label for="name">Name</label>
+                                <div class="input-underline"></div>
+                            </div>
+                            <div class="input-container">
+                                <input type="email" id="email" required>
+                                <label for="email">Email Address</label>
+                                <div class="input-underline"></div>
+                            </div>
+                            <div class="input-container">
+                                <textarea id="message" rows="5" required></textarea>
+                                <label for="message">Message Details</label>
+                                <div class="input-underline"></div>
+                            </div>
+                            <button type="submit" class="btn-submit">
+                                Send Transmit <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Project Hub Modal Container -->
+    <div id="project-hub-modal" class="modal-overlay">
+        <div class="hub-container">
+            <button class="close-modal" aria-label="Close project modal">&times;</button>
+            <h2 id="hub-title" class="section-title" style="font-size: 2rem; margin-bottom: 25px;">Project Hub</h2>
+            
+            <div class="hub-layout">
+                <!-- Tabs navigation -->
+                <aside class="hub-sidebar">
+                    <button id="tab-btn-media" class="hub-tab-btn active" onclick="switchHubTab('media')">
+                        <i class="fas fa-images"></i> Media & Gallery
+                    </button>
+                    <button id="tab-btn-docs" class="hub-tab-btn" onclick="switchHubTab('docs')">
+                        <i class="fas fa-file-alt"></i> PDF Report
+                    </button>
+                    <button id="tab-btn-presentation" class="hub-tab-btn" onclick="switchHubTab('presentation')">
+                        <i class="fas fa-tv"></i> Presentation
+                    </button>
+                    <button id="tab-btn-code" class="hub-tab-btn" onclick="switchHubTab('code')">
+                        <i class="fab fa-github"></i> Source Code
+                    </button>
+                </aside>
+                
+                <!-- Panels Content -->
+                <div class="hub-content">
+                    <!-- Media panel -->
+                    <div id="hub-tab-media" class="hub-pane active">
+                        <div class="hub-media-wrapper">
+                            <div class="hub-media-display">
+                                <img id="hub-media-img" src="" alt="Project screenshot view" style="display: none;">
+                                <video id="hub-media-video" controls style="display: none;"></video>
+                            </div>
+                            <div class="hub-media-controls">
+                                <button class="btn btn-secondary" onclick="prevHubMedia()"><i class="fas fa-chevron-left"></i> Previous</button>
+                                <span id="hub-media-counter" class="hub-counter">1 / 5</span>
+                                <button class="btn btn-secondary" onclick="nextHubMedia()">Next <i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Docs panel -->
+                    <div id="hub-tab-docs" class="hub-pane">
+                        <div class="hub-doc-preview">
+                            <div class="doc-cover-mockup">
+                                <i class="fas fa-file-pdf doc-large-icon"></i>
+                                <h4 id="hub-doc-filename">Report.pdf</h4>
+                                <p id="hub-doc-desc">Documentation and architecture design of the application.</p>
+                            </div>
+                            <div style="margin-top: 15px;">
+                                <a id="hub-doc-btn-view" href="" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> Open Full PDF</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Presentation panel -->
+                    <div id="hub-tab-presentation" class="hub-pane">
+                        <div class="hub-doc-preview">
+                            <div class="doc-cover-mockup" style="background: rgba(6, 182, 212, 0.03); border-color: rgba(6, 182, 212, 0.2);">
+                                <i class="fas fa-tv doc-large-icon" style="color: var(--color-secondary); filter: drop-shadow(0 0 10px rgba(6, 182, 212, 0.3));"></i>
+                                <h4>Presentation Interactive Canva</h4>
+                                <p>Consult presentation slides, pitch, and marketing analysis of the project directly on Canva.</p>
+                            </div>
+                            <div style="margin-top: 15px;">
+                                <a id="hub-presentation-link" href="" target="_blank" class="btn btn-primary"><i class="fas fa-external-link-alt"></i> View Presentation</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Git Source Code panel -->
+                    <div id="hub-tab-code" class="hub-pane">
+                        <div class="terminal-mockup">
+                            <div class="terminal-header">
+                                <span class="term-dot red"></span>
+                                <span class="term-dot yellow"></span>
+                                <span class="term-dot green"></span>
+                                <span class="term-title">git@github.com:Houmamba1/...</span>
+                            </div>
+                            <div class="terminal-body">
+                                <p class="term-line"><span class="term-prompt">houmam@portfolio:~$</span> git clone <span id="hub-git-clone-cmd" style="color: var(--color-secondary);">https://github.com/Houmamba1/...</span></p>
+                                <p class="term-line success">Cloning into repository...</p>
+                                <p class="term-line">Checking out main branch...</p>
+                                <p class="term-line success">Done. Ready for exploration.</p>
+                            </div>
+                        </div>
+                        <div style="margin-top: 25px; display: flex; gap: 15px; justify-content: center;">
+                            <a id="hub-code-btn-v1" href="" target="_blank" class="btn btn-secondary"><i class="fab fa-github"></i> GitHub Repository</a>
+                            <a id="hub-code-btn-v2" href="" target="_blank" class="btn btn-secondary" style="display: none;"><i class="fab fa-github"></i> Version 2</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal Gallery Overlay -->
+    <div id="lightbox-overlay" class="lightbox-modal">
+        <button class="close-lightbox close-modal" aria-label="Close gallery modal">&times;</button>
+        <div class="lightbox-content">
+            <button class="lightbox-arrow prev" aria-label="Previous image">&#10094;</button>
+            <img id="lightbox-img" src="" alt="Active lightbox view" style="display: none;">
+            <video id="lightbox-video" controls style="display: none;"></video>
+            <button class="lightbox-arrow next" aria-label="Next image">&#10095;</button>
+            <div id="lightbox-caption" class="lightbox-caption"></div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 EL BADRA HOUMAM. All Rights Reserved. Initialization Complete.</p>
+        </div>
+    </footer>
+
+    <!-- Script Entry -->
+    <script src="js/script.js"></script>
+</body>
+</html>
