@@ -344,7 +344,7 @@ section {
 }
 
 .hero-name {
-    font-size: clamp(3.5rem, 8vw, 6.5rem);
+    font-size: clamp(2.2rem, 10vw, 6.5rem);
     font-weight: 800;
     line-height: 0.92;
     margin-bottom: var(--space-md);
@@ -1354,7 +1354,7 @@ section {
 }
 
 .contact-brand-title {
-    font-size: clamp(2.5rem, 5vw, 4rem);
+    font-size: clamp(1.8rem, 8vw, 4rem);
     font-weight: 800;
     line-height: 1.1;
     background: linear-gradient(135deg, #fff 30%, var(--color-primary) 100%);
@@ -2011,14 +2011,43 @@ footer p {
 }
 
 @media (max-width: 768px) {
+    .container {
+        padding: 0 var(--space-sm);
+    }
+    
+    .contact-form {
+        padding: var(--space-md);
+    }
+
+    .hero-name {
+        line-height: 1.1;
+    }
+    
+    .hero-role-wrapper {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .hero-grid {
+        gap: var(--space-md);
+    }
+
     section {
-        padding: var(--space-lg) 0;
+        padding: var(--space-md) 0;
     }
     
     .header-nav {
         width: max-content;
-        max-width: 95%;
+        max-width: 90vw;
         padding: 6px 16px;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        border-radius: 40px;
+    }
+    
+    .header-nav::-webkit-scrollbar {
+        display: none;
     }
     
     .nav-text {
@@ -2026,12 +2055,16 @@ footer p {
     }
     
     .nav-links {
-        gap: 8px;
+        justify-content: flex-start;
+        gap: 6px;
+        flex-wrap: nowrap;
+        width: max-content;
+        padding-right: 8px;
     }
     
     .nav-links li a {
         font-size: 0.75rem;
-        padding: 6px 10px;
+        padding: 6px 8px;
     }
     
     .stats-grid {
